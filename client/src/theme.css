@@ -1,0 +1,446 @@
+/* BAYFLOW BLACK + ORANGE
+   Main surfaces: black and charcoal. Orange: action and emphasis.
+   Off-white is for type and small details, not page backgrounds. */
+:root {
+  --navy: #101011;
+  --deep: #090909;
+  --stone: #101011;
+  --coral: #ff7a18;
+  --coral-strong: #ff9b50;
+  --orange-tint: #352315;
+  --ink: #ffffff;
+  --muted: #d1d1d1;
+  --line: #393638;
+  --sand: #231c17;
+  color: var(--ink);
+  background: #101011;
+  color-scheme: dark;
+}
+
+body, #root, .shell, .main-area, .content {
+  background: #101011;
+  color: #ffffff;
+}
+
+/* Fixed black navigation / independently scrolling content. */
+.sidebar {
+  background: #070708;
+  color: #ffffff;
+  border-right: 1px solid #2a2827;
+}
+.brand-mark { background: #1c1511; border-color: #ff7a18; }
+.brand-text strong { color: #fffaf5; }
+.brand-text small, .side-section-title { color: #d9d9d9; }
+.side-nav { scrollbar-color: #ff7a18 #151314; }
+.nav-link { color: #d5cfc9; }
+.nav-link:hover { background: #281c15; border-color: #4c3322; color: #fff; }
+.nav-link.active {
+  color: #16110d;
+  background: #ff7a18;
+  border-color: #ff7a18;
+  box-shadow: inset 3px 0 0 #ffe2cb;
+}
+.nav-current { background: #16110d; }
+.side-bottom { border-color: #38302b; }
+.side-feature {
+  background: linear-gradient(145deg, #251c16, #151313);
+  border-color: #503321;
+}
+.side-feature::after { border-color: #774423; }
+.side-feature strong { color: #fffaf5; }
+.side-feature p, .side-logout { color: #c3b7af; }
+.side-feature-link, .side-feature span { color: #ff9b50; }
+.side-feature-icon { background: #ff7a18; color: #17100a; }
+.side-author { color: #c9c9c9; }
+.side-logout:hover { color: #ff9b50; }
+
+/* No off-white header or off-white page. */
+.topbar {
+  background: rgba(16, 16, 17, .97);
+  color: #ffffff;
+  border-bottom: 1px solid #332c28;
+  backdrop-filter: blur(12px);
+}
+.topbar .breadcrumb, .breadcrumb { color: #d9d9d9; }
+.topbar .breadcrumb strong { color: #fffaf4; }
+.icon-btn { color: #e5dcd3; }
+.icon-btn:hover { color: #ff9b50; background: #332218; }
+.avatar { background: #ff7a18; color: #1b130c; }
+.online-chip {
+  background: #241e19;
+  color: #ffaf76;
+  border: 1px solid #5b371f;
+}
+.online-chip i, .hero-kicker span { background: #ff7a18; box-shadow: 0 0 0 4px #3c281b; }
+.online-chip.connection-warning {
+  background: #33251c;
+  color: #ffffff;
+  border-color: #a14c1c;
+}
+
+/* Workspace typography and date/filter widgets. */
+.content, .footer { background: #101011; }
+.footer { color: #c9c9c9; border-color: #35302c; }
+.page-intro h1, .page-intro h1 em,
+.card-heading h3, .metric strong,
+.empty h3, .floor-bay-body h3,
+.service-details h3, .booking-title-row h3,
+.modal-head h2, .login-panel h2 {
+  color: #fffaf5;
+}
+.page-intro h1 em, .editorial-strip em,
+.login-copy em, .login-panel h2 em,
+.brand-dot, .eyebrow .accent-line { color: #ff8b35; }
+.page-intro p:not(.eyebrow), .card-heading p,
+.metric small, .eyebrow, .toolbar-counter,
+.chart-totals small, .service-performance span,
+.service-index, .service-details p,
+.booking-info span, .booking-title-row small,
+.booking-bottom small, .arrival-meta small,
+.floor-bay-body p, .floor-footer small,
+.modal-head p, .login-panel p:not(.eyebrow),
+.login-hint, .login-credit, .empty p,
+.invoice-note, .side-section-title {
+  color: #d9d9d9;
+}
+.eyebrow { color: #ffab72; }
+.accent-line { background: #ff7a18; }
+
+/* Orange is the primary action, not merely a decoration. */
+.btn-dark, .btn-accent, .hero-button, .login-submit {
+  background: #ff7a18;
+  color: #18110b;
+  border-color: #ff7a18;
+  font-weight: 800;
+}
+.btn-dark:hover, .btn-accent:hover, .hero-button:hover, .login-submit:hover {
+  background: #ff9f58;
+  color: #18110b;
+  border-color: #ff9f58;
+}
+.btn-outline, .btn-quiet {
+  background: #211b18;
+  color: #f9eee5;
+  border: 1px solid #594333;
+}
+.btn-outline:hover, .btn-quiet:hover {
+  background: #37251c;
+  color: #ffac70;
+  border-color: #ff7a18;
+}
+.text-link, .service-quick-book { color: #ff9b50; }
+.service-quick-book {
+  background: #302016;
+  border: 1px solid #905025;
+}
+.service-quick-book:hover { color: #17110d; background: #ff7a18; }
+
+.date-control, .search, .toolbar select, .week-ribbon,
+.field input, .field select, .login-form .field input {
+  background: #232124;
+  color: #fff6ef;
+  border: 1px solid #514238;
+}
+.date-control input, .search input {
+  color: #fff6ef;
+  background: transparent;
+}
+.date-control input::-webkit-calendar-picker-indicator,
+.field input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: none;
+}
+input::placeholder { color: #c9c9c9; opacity: 1; }
+.field > span { color: #ffffff; }
+.field input:focus, .field select:focus, .search:focus-within,
+.date-control:focus-within {
+  border-color: #ff7a18;
+  outline-color: rgba(255, 122, 24, .25);
+}
+select option { background: #252124; color: #fff6ef; }
+
+/* The entire dashboard card system is dark, not white. */
+.surface-card, .metric, .booking-card, .floor-bay,
+.service-tile, .table-wrap {
+  color: #ffffff;
+  background: #1c1b1d;
+  border: 1px solid #393336;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, .11);
+}
+.metric-feature {
+  background: linear-gradient(135deg, #ff7a18, #d65a06);
+  color: #1a1009;
+  border-color: #ff7a18;
+}
+.metric-feature strong, .metric-feature .metric-top,
+.metric-feature small, .metric-feature .metric-icon {
+  color: #18100b;
+}
+.metric-feature .metric-icon { background: rgba(255, 249, 242, .3); }
+.metric-top { color: #c9b7a9; }
+.metric-icon { color: #ff9b50; background: #322117; }
+.metric strong { color: #fffaf4; }
+.card-heading h3, .service-performance strong { color: #fff8f1; }
+.arrival { border-bottom-color: #383130; }
+.arrival-meta strong, .mini-bay strong { color: #f9f2ea; }
+.arrival-end { color: #f7e2d2; }
+.arrival-meta small { color: #d9d9d9; }
+.mini-bay, .mini-bay-busy {
+  background: #252123;
+  color: #fff4ea;
+  border: 1px solid #483a34;
+}
+.mini-bay-busy { background: #2b211c; border-color: #684224; }
+.mini-bay:hover, .mini-bay:focus-within { border-color: #ff7a18; }
+.mini-bay-top, .mini-bay small, .legend { color: #d9d9d9; }
+.bay-illustration { color: #ffb07a; }
+.bay-lines { border-color: #654633; }
+.bay-led, .dot-free, .bay-availability i { background: #ff7a18; }
+.dot-busy, .bay-availability.occupied i { background: #b6aaa0; }
+
+/* Cards, tables and all list content. */
+.booking-photo, .service-photo, .arrival-photo { background: #151313; }
+.booking-title-row h3, .booking-bottom strong,
+.service-details > div:last-child strong,
+.table-name strong, .chart-totals,
+.floor-bay-body h3 { color: #fffaf5; }
+.booking-info, .booking-bottom, .booking-title-row,
+.booking-body, .service-details, .floor-bay-body,
+.floor-footer { color: #f3e8df; }
+.booking-bottom, .floor-footer { border-color: #393336; }
+.segmented {
+  background: #1b1b1b;
+  border-color: #45403d;
+}
+.segmented button { color: #ffffff; }
+.segmented button:hover { color: #ffae70; }
+.segmented button.selected, .segmented .selected {
+  background: #ff7a18;
+  color: #17100a;
+}
+.floor-bay.occupied { border-color: #70401f; }
+.floor-visual {
+  background: linear-gradient(145deg, #2b2625, #171719);
+  color: #f9ba8f;
+}
+.floor-number { color: #756052; }
+.floor-bay .eyebrow, .bay-availability { color: #ff9b50; }
+.bay-availability:not(.occupied),
+.bay-availability.occupied {
+  background: #30241c;
+  color: #ffb47b;
+}
+.bay-availability.occupied {
+  background: #303030;
+  color: #ffffff;
+}
+.note-box, .invoice-note {
+  background: #2e211b;
+  color: #f4e5db;
+  border: 1px solid #65412a;
+}
+.note-box strong, .note-box p, .invoice-note b { color: #f4e5db; }
+.editorial-strip {
+  background: #281a14;
+  color: #fff3e9;
+  border: 1px solid #593622;
+}
+.editorial-strip .eyebrow { color: #ffab72; }
+.editorial-strip p { color: #d2b5a2; }
+.editorial-strip-icon { background: #ff7a18; color: #1e120b; }
+/* All table cells have their own dark background and readable text. */
+.table-wrap {
+  background: #1c1b1d;
+  border-color: #393638;
+}
+.data-table {
+  color: #ffffff;
+  background: #1c1b1d;
+}
+.data-table th {
+  background: #111111;
+  color: #ffffff;
+  border-color: #393638;
+  font-size: 10px;
+}
+.data-table td {
+  background: #1c1b1d;
+  color: #ffffff;
+  border-color: #393638;
+}
+.data-table tr:hover td {
+  background: #2e251f;
+  color: #ffffff;
+}
+.data-table td strong,
+.data-table td > small {
+  color: #ffffff;
+}
+.person-avatar {
+  background: #3c2719;
+  color: #ffb47b;
+}
+.vehicle-badge {
+  background: #303030;
+  color: #ffffff;
+  border: 1px solid #4d4d4d;
+}
+.data-table .text-success {
+  color: #ffffff !important;
+}
+.data-table .text-due {
+  color: #ffac70 !important;
+}
+
+/* Calendar, trends and summaries. */
+.week-day { background: #252124; border: 1px solid #483b34; color: #f2e4d9; }
+.week-day small { color: #d9d9d9; }
+.week-day:hover { background: #3a291d; border-color: #ff7a18; }
+.week-day.active { color: #17100a; border-color: #ff7a18; background: #ff7a18; }
+.week-day.active small { color: #3d2311; }
+.week-ribbon { background: #191719; border-color: #3f3531; }
+.bar-track, .performance-track, .job-progress { background: #353034; }
+.bar-fill, .performance-track span, .job-progress span { background: #ff7a18; }
+.bar-column, .service-performance span { color: #d9d9d9; }
+
+/* Make all status labels legible on the charcoal cards. */
+.status,
+.status-ready, .status-completed, .status-booked,
+.status-in-service, .status-quality-check, .status-cancelled {
+  background: #35281f !important;
+  color: #ffc090 !important;
+  border: 1px solid #74492c;
+}
+.status-completed, .status-ready {
+  background: #2b2928 !important;
+  color: #f9e3ce !important;
+}
+.status-cancelled { background: #302326 !important; color: #e8ada0 !important; }
+.status i { background: currentColor; }
+
+/* Dark forms, dialogs and login. */
+.modal-backdrop { background: rgba(0, 0, 0, .80); }
+.modal, .modal-head {
+  background: #1b191b;
+  color: #f9f2ea;
+  border-color: #493932;
+}
+.modal { border: 1px solid #493932; }
+.modal-head { border-bottom: 1px solid #493932; }
+.modal-head h2 { color: #fffaf4; }
+.form-actions { border-top-color: #413732; }
+.selectable-service, .bay-pick {
+  background: #252123;
+  color: #f6e8db;
+  border: 1px solid #4d4038;
+}
+.selectable-service small, .bay-pick small { color: #d9d9d9; }
+.bay-pick strong { color: #f7e7da; }
+.selectable-service.is-selected, .bay-pick.is-selected {
+  background: #402b1e;
+  border-color: #ff7a18;
+  box-shadow: 0 0 0 1px #ff7a18 inset;
+}
+.selectable-service:hover:not(:disabled), .bay-pick:hover:not(:disabled) { border-color: #ff7a18; }
+.bay-pick:disabled {
+  opacity: 1;
+  background: #282828;
+  color: #d1d1d1;
+  border-style: dashed;
+  cursor: not-allowed;
+}
+.bay-pick:disabled strong,
+.bay-pick:disabled small {
+  color: #d1d1d1;
+}
+.booking-total { background: #ff7a18; color: #17100b; }
+.booking-total strong, .booking-total span { color: #17100b; }
+.form-warning, .form-error {
+  background: #40291e;
+  border: 1px solid #b75e28;
+  color: #ffd4b4;
+}
+.empty { color: #d9d9d9; }
+.empty h3 { color: #fff6ec; }
+.toast { background: #322015; color: #fff3e9; border: 1px solid #ff7a18; }
+.toast button { color: #ffb07a; }
+.connection-banner { background: #33251c; color: #fff1e4; border-color: #a35a2c; }
+.connection-banner p, .connection-banner strong { color: #ffeadb; }
+
+.login-screen { background: #101011; color: #fff7ef; }
+.login-panel { background: #171619; color: #fff7ef; }
+.login-panel h2 { color: #fff8f1; }
+.login-panel h2 em, .login-copy em { color: #ff8c35; }
+.login-panel p:not(.eyebrow) { color: #c9bdb3; }
+.login-copy span { color: #ffab72; }
+.login-form .field input { background: #282325; color: #fff8f1; border-color: #6b4a33; }
+.login-hint, .login-credit { color: #bfb2a6; }
+.login-visual { background: #080809; }
+.login-visual-shade { background: linear-gradient(180deg, rgba(0, 0, 0, .95), rgba(0, 0, 0, .22) 40%, rgba(0, 0, 0, .93)); }
+
+/* Keep scrolling smooth and the app usable at short heights. */
+.main-area { background: #101011; scroll-behavior: smooth; }
+.main-area::-webkit-scrollbar { width: 9px; }
+.main-area::-webkit-scrollbar-thumb { background: #554235; border: 2px solid #101011; border-radius: 99px; }
+.sidebar .side-nav::-webkit-scrollbar-thumb { background: #ff7a18; }
+@media (max-width: 700px) {
+  .sidebar { background: #070708; }
+  .main-area, .topbar, .content { background: #101011; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .main-area { scroll-behavior: auto; }
+}
+
+/* Keep metric text dark on the solid orange feature card. */
+.metric.metric-feature strong,
+.metric.metric-feature .metric-top,
+.metric.metric-feature small,
+.metric.metric-feature .metric-icon {
+  color: #19100b;
+}
+
+/* Preserve visible keyboard focus throughout the dark UI. */
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #ffab72;
+  outline-offset: 2px;
+}
+
+
+/* Remaining shared controls: never fall back to the old light theme. */
+.sync-btn {
+  background: #242424;
+  color: #ffffff;
+  border-color: #494949;
+}
+.sync-btn:hover {
+  background: #35251a;
+  color: #ffb47b;
+}
+.done-note,
+.free-hint,
+.service-details > div:last-child span {
+  color: #ffffff;
+}
+.service-details > div:last-child {
+  border-color: #393638;
+}
+.connection-banner button {
+  background: #242424;
+  color: #ffffff;
+  border-color: #a35a2c;
+}
+.connection-banner button:hover {
+  background: #39281d;
+  color: #ffffff;
+  border-color: #ff7a18;
+}
+.photo-missing,
+.image-fallback {
+  background: linear-gradient(140deg, #242424, #151515);
+  color: #ffffff;
+}
+::selection {
+  background: #ff7a18;
+  color: #151515;
+}
