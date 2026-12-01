@@ -1,6 +1,8 @@
 import { LayoutDashboard, CalendarDays, Wrench, UsersRound, Sparkles, ReceiptText, ChartNoAxesCombined } from 'lucide-react';
 // API address supplied by the frontend environment settings.
-export const API = import.meta.env.VITE_API_URL || 'http://localhost:5050/api';
+export const API = import.meta.env.DEV
+  ? 'http://localhost:5050/api'
+  : 'https://bayflow-q961.onrender.com/api';
 // Unsplash editorial photographs. These show example cars, not customer vehicles.
 const remotePhotos = {
   hero: 'https://images.unsplash.com/photo-1618849888004-61415f08a7ad?auto=format&fit=crop&w=1700&q=82',
